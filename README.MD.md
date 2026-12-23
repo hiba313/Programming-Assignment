@@ -52,4 +52,4 @@ pip install pandas requests
 ## **6. Git Workflow**
 The project files were uploaded to GitHub and managed using the main branch. The repository provides one place to access the project files.
 
-
+Project documentation updated
